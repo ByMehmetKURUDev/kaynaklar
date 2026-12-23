@@ -24,7 +24,7 @@ Yapay zekâ, otomasyon, tasarım ve yazılım geliştirme için seçtiğimiz 106
 
 Anthropic'in resmi Claude becerisi örnekleri: tasarım, test, MCP ve kurumsal iş akışları için hazır SKILL.md klasörleri ve kendi beceriniz için şablon.
 
-- Proje: [anthropics/skills](https://github.com/anthropics/skills) · Lisans: Apache-2.0 / source-available · Ücretsiz · Açık kaynak
+- Proje: [anthropics/skills](https://github.com/anthropics/skills) · Lisans: Apache-2.0 · Ücretsiz · Açık kaynak
 - Türkçe rehber: [mehmetkuru.dev/kaynaklar/anthropic-skills/](https://mehmetkuru.dev/kaynaklar/anthropic-skills/)
 - Video: [YouTube Shorts](https://youtube.com/shorts/Uv_9-j3rO3Y)
 
@@ -370,7 +370,7 @@ Web, masaüstü ve mobil için ücretsiz, açık kaynak video düzenleyici OpenC
 
 Türkçe dahil 600'den fazla dilde metni sese çeviren, ses tasarımı ve klonlama sunan açık kaynak TTS modeli OmniVoice; yerelde ve hızlı çalışır.
 
-- Proje: [k2-fsa/OmniVoice](https://github.com/k2-fsa/OmniVoice) · Lisans: Apache-2.0 · Ücretsiz · Açık kaynak
+- Proje: [k2-fsa/OmniVoice](https://github.com/k2-fsa/OmniVoice) · Lisans: Apache-2.0 (kod) / CC-BY-NC (model) · Ücretsiz · Açık kaynak
 - Türkçe rehber: [mehmetkuru.dev/kaynaklar/omnivoice/](https://mehmetkuru.dev/kaynaklar/omnivoice/)
 - Video: [YouTube Shorts](https://youtube.com/shorts/bknUEXqcjpc)
 
@@ -410,7 +410,7 @@ OpenAI Whisper; Türkçe dahil çok dilli konuşmayı bilgisayarınızda metne �
 
 Açık kaynak OpenScreen; ekran kaydını otomatik yakınlaştırma, imleç efektleri ve cihaz içi altyazıyla şık bir ürün demosuna çevirir. Screen Studio alternatifi.
 
-- Proje: [EtienneLescot/openscreen](https://github.com/EtienneLescot/openscreen) · Lisans: MIT · Ücretsiz · Açık kaynak
+- Proje: [getopenscreen/openscreen](https://github.com/getopenscreen/openscreen) · Lisans: MIT · Ücretsiz · Açık kaynak
 - Türkçe rehber: [mehmetkuru.dev/kaynaklar/openscreen/](https://mehmetkuru.dev/kaynaklar/openscreen/)
 - Video: [YouTube Shorts](https://youtube.com/shorts/n1b17EKXhKQ)
 
@@ -1098,4 +1098,4 @@ Her yapay zekâ sohbet aracında işe yarayan topluluk istemleri, ücretsiz etki
 
 Bu depo yalnız bağlantı ve kısa özet içerir. Projeler kendi sahiplerine aittir ve kendi lisanslarıyla dağıtılır. Liste her gün mehmetkuru.dev verisinden otomatik güncellenir.
 
-Son veri güncellemesi: 2026-11-24 · [github.com/ByMehmetKURUDev/kaynaklar](https://github.com/ByMehmetKURUDev/kaynaklar)
+Son veri güncellemesi: 2026-12-22 · [github.com/ByMehmetKURUDev/kaynaklar](https://github.com/ByMehmetKURUDev/kaynaklar)

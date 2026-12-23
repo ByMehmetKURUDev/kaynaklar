@@ -24,7 +24,7 @@
 
 Anthropic's official Claude skill examples: ready SKILL.md folders for design, testing, MCP and business workflows, plus a template for your own skills.
 
-- Project: [anthropics/skills](https://github.com/anthropics/skills) · License: Apache-2.0 / source-available · Free · Open source
+- Project: [anthropics/skills](https://github.com/anthropics/skills) · License: Apache-2.0 · Free · Open source
 - Guide: [mehmetkuru.dev/en/kaynaklar/anthropic-skills/](https://mehmetkuru.dev/en/kaynaklar/anthropic-skills/)
 - Video: [YouTube Shorts](https://youtube.com/shorts/Uv_9-j3rO3Y)
 
@@ -370,7 +370,7 @@ OpenCut is a free, open-source video editor for web, desktop and mobile; use the
 
 Open-source TTS model OmniVoice speaks more than 600 languages, including Turkish, with voice design and cloning, and runs fast locally.
 
-- Project: [k2-fsa/OmniVoice](https://github.com/k2-fsa/OmniVoice) · License: Apache-2.0 · Free · Open source
+- Project: [k2-fsa/OmniVoice](https://github.com/k2-fsa/OmniVoice) · License: Apache-2.0 (kod) / CC-BY-NC (model) · Free · Open source
 - Guide: [mehmetkuru.dev/en/kaynaklar/omnivoice/](https://mehmetkuru.dev/en/kaynaklar/omnivoice/)
 - Video: [YouTube Shorts](https://youtube.com/shorts/bknUEXqcjpc)
 
@@ -410,7 +410,7 @@ OpenAI Whisper transcribes multilingual speech, including Turkish, on your compu
 
 Open-source OpenScreen turns screen recordings into polished product demos with auto-zoom, cursor effects and on-device captions. A Screen Studio alternative.
 
-- Project: [EtienneLescot/openscreen](https://github.com/EtienneLescot/openscreen) · License: MIT · Free · Open source
+- Project: [getopenscreen/openscreen](https://github.com/getopenscreen/openscreen) · License: MIT · Free · Open source
 - Guide: [mehmetkuru.dev/en/kaynaklar/openscreen/](https://mehmetkuru.dev/en/kaynaklar/openscreen/)
 - Video: [YouTube Shorts](https://youtube.com/shorts/n1b17EKXhKQ)
 
@@ -1098,4 +1098,4 @@ More than 500 hands-on lessons in 20 phases; each produces a prompt, skill, agen
 
 This repository only contains links and short summaries. Each project belongs to its owners and is distributed under its own license. The list is updated daily from mehmetkuru.dev data.
 
-Data last updated: 2026-11-24 · [github.com/ByMehmetKURUDev/kaynaklar](https://github.com/ByMehmetKURUDev/kaynaklar)
+Data last updated: 2026-12-22 · [github.com/ByMehmetKURUDev/kaynaklar](https://github.com/ByMehmetKURUDev/kaynaklar)
